@@ -1,0 +1,14 @@
+tracker/build/
+tracker/config.local.h
+web/config.php
+web/LiteTracker.dll
+.vs/
+*.user
+LiteTracker*.txt
+*.job
+*.job.split
+*.tmp
+web/mirror.local.php
+web/steam.local.php
+cloudflare/worker.local.mjs
+.vscode/
